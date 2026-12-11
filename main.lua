@@ -71,6 +71,7 @@ if true then
     assert(SMODS.load_file("jokers/diolch.lua"))()
     assert(SMODS.load_file("jokers/sawmark.lua"))()
     assert(SMODS.load_file("jokers/stoneimp.lua"))()
+    assert(SMODS.load_file("jokers/pinkfella.lua"))()
 end
 -- load the consumables
 if true then
